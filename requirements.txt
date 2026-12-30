@@ -1,3 +1,6 @@
 pygame-ce==2.5.8   # desktop dev; the Android build uses python-for-android's pygame recipe
 pillow==13.0.0     # only for iterations/review_harness.py
 hello world
+i5 11th gen 
+ram 8 gb
+gpu rtx 5090 ti
